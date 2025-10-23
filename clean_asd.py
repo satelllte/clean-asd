@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-cleanup_asd.py — Recursively scan a directory and remove all Ableton .asd files.
+clean_asd.py — Recursively scan a directory and remove all Ableton .asd files.
 
 Usage:
-    cleanup_asd --dir=/path/to/scan
+    clean_asd --dir=/path/to/scan
 Options:
     --dir       Root directory to start scanning
     --dry-run   Show what would be deleted without removing files
