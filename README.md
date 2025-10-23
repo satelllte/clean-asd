@@ -4,7 +4,7 @@ Recursively remove all Ableton `.asd` files.
 
 ## Installation
 
-Clone the repo and make the script as a global command:
+Clone the repository and make the script available as a global command:
 
 ```sh
 chmod +x clean_asd.py
