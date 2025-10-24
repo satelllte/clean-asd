@@ -14,5 +14,8 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v4
 
+      - name: Python version
+        run: python3 --version
+
       - name: Test
         run: python3 ./tests/clean-asd.test.py
