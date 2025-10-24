@@ -16,3 +16,7 @@ updates:
       interval: 'monthly'
     commit-message:
       prefix: 'github-actions'
+    groups:
+      all:
+        patterns:
+          - '*'
