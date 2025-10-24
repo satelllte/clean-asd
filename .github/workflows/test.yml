@@ -15,6 +15,8 @@ jobs:
 
       - name: Set up Python
         uses: actions/setup-python@v4
+        with:
+          python-version-file: '.python-version'
 
       - name: Python version
         run: python3 --version
